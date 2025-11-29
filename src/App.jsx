@@ -5,7 +5,7 @@ import AdminDashboard from "./AdminDashboard";
 
 function App() {
   return (
-    <Router>
+    <Router basename="/">
       <Routes>
         <Route path="/" element={<Login />} />
         <Route path="/home" element={<HomePage />} />
